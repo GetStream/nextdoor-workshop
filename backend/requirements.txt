@@ -10,5 +10,5 @@ packaging==23.1
 Werkzeug==2.3.6
 zipp==3.16.2
 stream-chat==4.9.0
-flask-cors==4.0.0
+flask-cors==6.0.0
 python-dotenv==1.0.0
